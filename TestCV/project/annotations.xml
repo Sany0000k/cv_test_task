@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2805348</id>
+      <name>train</name>
+      <size>7</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-01 20:44:56.275052+00:00</created>
+      <updated>2026-12-01 20:49:07.363098+00:00</updated>
+      <subset>train</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>6</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4782797</id>
+          <start>0</start>
+          <stop>6</stop>
+          <url>https://app.cvat.ai/api/tasks/2805348/dataset/export/api/jobs/4787397</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>chulanov.alexander</username>
+        <email>chulanov.alexander@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>vehicle</name>
+          <color>#10a0c0</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-01 20:49:39.858125+00:00</dumped>
+  </meta>
+  <image id="0" name="evalframe_000001.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="1285.92" ytl="48.60" xbr="1471.26" ybr="577.32" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="916.24" ytl="1935.20" xbr="1072.46" ybr="2313.15" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="evalframe_000002.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="276.24" ytl="277.24" xbr="477.81" ybr="700.55" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="1092.61" ytl="151.26" xbr="1253.87" ybr="423.39" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="1122.85" ytl="443.54" xbr="1314.35" ybr="771.10" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="880.96" ytl="2071.26" xbr="1072.46" ybr="2464.33" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="1379.86" ytl="3008.58" xbr="1803.17" ybr="3824.96" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="346.79" ytl="3668.74" xbr="543.32" ybr="3819.92" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="evalframe_000003.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="1495.76" ytl="3457.09" xbr="1757.81" ybr="3835.04" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="377.02" ytl="1244.80" xbr="533.24" ybr="1552.20" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="911.20" ytl="2156.93" xbr="1112.77" ybr="2590.32" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="1440.33" ytl="2912.83" xbr="1672.14" ybr="3406.69" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="evalframe_000004.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="955.18" ytl="2274.80" xbr="1126.70" ybr="2623.49" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="evalframe_000005.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="953.82" ytl="3291.54" xbr="1158.21" ybr="3783.36" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="941.43" ytl="1975.51" xbr="1122.85" ybr="2353.46" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="387.10" ytl="0.08" xbr="533.24" ybr="211.73" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="evalframe_000006.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="998.53" ytl="3604.52" xbr="1177.37" ybr="3840.00" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="928.70" ytl="1842.38" xbr="1092.29" ybr="2213.70" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="evalframe_000007.jpg" width="2160" height="3840">
+    <box label="vehicle" source="manual" occluded="0" xtl="0.00" ytl="1273.18" xbr="161.80" ybr="1643.64" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="937.50" ytl="1945.80" xbr="1117.70" ybr="2366.79" z_order="0">
+    </box>
+    <box label="vehicle" source="manual" occluded="0" xtl="416.90" ytl="1114.50" xbr="621.96" ybr="1511.89" z_order="0">
+    </box>
+    <box label="vehicle" source="file" occluded="0" xtl="195.38" ytl="1813.73" xbr="312.54" ybr="1993.73" z_order="0">
+    </box>
+  </image>
+</annotations>

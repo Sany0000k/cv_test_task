@@ -1,0 +1,5 @@
+path: "/Users/alexanderchulanov/Documents/TestCV/project/Data/eval_metrics/eval_yolo_dataset"
+train: images/val
+val: images/val
+names:
+  0: vehicle

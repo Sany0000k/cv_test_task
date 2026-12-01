@@ -1,0 +1,4 @@
+distance_band,TP,FP,FN,GT_objects,detection_rate,precision,false_alarms_per_min,TTFD_mean_seconds,TTFD_median_seconds,tracks_never_detected
+0-200m,9,114,13,22,0.4090909090909091,0.07317073170731707,977.1428571428571,,,
+200-400m,0,21,0,0,,0.0,180.0,,,
+over-400m,0,0,0,0,,,0.0,,,

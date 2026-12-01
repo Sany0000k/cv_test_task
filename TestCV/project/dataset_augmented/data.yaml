@@ -1,0 +1,5 @@
+path: "/Users/alexanderchulanov/Documents/TestCV/project/dataset_augmented"
+train: images/train
+val: images/val
+names:
+  0: vehicle
